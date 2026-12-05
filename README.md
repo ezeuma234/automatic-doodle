@@ -1,5 +1,13 @@
 # Customer Support Intent Classifier
 
+## Live Demo
+
+**Live API:** https://automatic-doodle-pfb9.onrender.com
+
+**Interactive API Documentation:** https://automatic-doodle-pfb9.onrender.com/docs
+
+Try submitting a customer support message through the `/predict` endpoint and see the model classify its intent.
+
 A machine learning project that classifies customer support messages into predefined categories using Natural Language Processing (NLP).
 
 ## Project Overview
