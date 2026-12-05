@@ -117,3 +117,65 @@ This project currently uses a small educational dataset. Its evaluation results 
 **Eze Uma Eileen**
 
 Aspiring AI Engineer | Python Developer
+
+## API Usage
+
+This project includes a REST API built with FastAPI.
+
+### Run the API locally
+
+First, train the model:
+
+```bash
+python src/train.py
+```
+
+Start the API server:
+
+```bash
+uvicorn src.api:app --reload
+```
+
+Open the interactive API documentation:
+
+http://127.0.0.1:8000/docs
+
+### Available Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | / | Check API status |
+| POST | /predict | Predict customer message intent |
+
+### Example Request
+
+```json
+{
+  "message": "I was charged twice for my order"
+}
+```
+
+### Example Response
+
+```json
+{
+  "message": "I was charged twice for my order",
+  "predicted_intent": "billing"
+}
+```
+
+## Deployment
+
+The application can be deployed on Render.
+
+**Build command:**
+
+```bash
+pip install -r requirements.txt && python src/train.py
+```
+
+**Start command:**
+
+```bash
+uvicorn src.api:app --host 0.0.0.0 --port $PORT
+```
