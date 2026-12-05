@@ -1,74 +1,119 @@
-# automatic-doodle
-a machine learning project  for classifying customer support messages using Python and scikit-learn
-Automatic Doodle — Customer Support Intent Classifier
+# Customer Support Intent Classifier
 
-Project Overview
+A machine learning project that classifies customer support messages into predefined categories using Natural Language Processing (NLP).
 
-Automatic Doodle is a supervised machine-learning project that classifies customer support messages into predefined categories using Natural Language Processing (NLP).
+## Project Overview
 
-The objective is to automatically identify the intent behind a customer’s message and direct it to the appropriate support category.
+This project uses supervised machine learning to identify the intent behind customer messages.
 
-Problem Statement
+It can classify messages into five categories:
 
-Customer support teams receive large volumes of messages daily. Manually categorizing these messages can be time-consuming.
+- Delivery
+- Billing
+- Returns
+- Account
+- Technical Support
 
-This project explores how machine learning can automate the classification process and improve customer support workflows.
+## Technologies Used
 
-Machine Learning Approach
+- Python
+- Pandas
+- Scikit-learn
+- TF-IDF Vectorization
+- Logistic Regression
+- Joblib
+- Pytest
 
-This project uses:
+## Project Structure
 
-* Natural Language Processing (NLP)
-* TF-IDF Vectorization for text feature extraction
-* Logistic Regression for supervised text classification
-* Scikit-learn for model development and evaluation
+```text
+automatic-doodle/
+├── data/
+│   └── intents.csv
+├── src/
+│   ├── train.py
+│   └── predict.py
+├── tests/
+│   └── test_predict.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
-Classification Categories
+## Installation
 
-1. Delivery
-2. Billing
-3. Returns
-4. Account Support
-5. Technical Support
+Clone the repository:
 
-Technologies
+```bash
+git clone https://github.com/ezeuma234/automatic-doodle.git
+cd automatic-doodle
+```
 
-* Python
-* Pandas
-* Scikit-learn
-* Joblib
-* Pytest
-* Git and GitHub
+Create and activate a virtual environment:
 
-Project Objectives
+```bash
+python -m venv .venv
+```
 
-* Prepare and organize a labeled text dataset.
-* Perform text feature extraction.
-* Train a supervised machine-learning model.
-* Evaluate model performance using accuracy, precision, recall, and F1-score.
-* Save and reuse the trained model.
-* Test predictions using new customer messages.
+Windows:
 
-Expected Output
+```bash
+.venv\Scripts\activate
+```
 
-The application should accept a customer message and return its predicted support category.
+Install dependencies:
 
-Example:
+```bash
+pip install -r requirements.txt
+```
 
-Input: “Where is my package?”
+## Train the Model
 
-Output: “Delivery”
+Run:
 
-Project Status
+```bash
+python src/train.py
+```
 
-In development.
+The model will be evaluated and saved as `intent_classifier.joblib`.
 
-This is an educational machine-learning project. Model performance will be reported after training and evaluation.
+## Make Predictions
 
-Future Improvements
+Run:
 
-* Expand the training dataset.
-* Compare multiple classification algorithms.
-* Add a confusion matrix.
-* Build a REST API using FastAPI.
-* Deploy the application online.
+```bash
+python src/predict.py
+```
+
+Enter a customer support message when prompted.
+
+## Run Tests
+
+```bash
+python -m pytest -v
+```
+
+## Machine Learning Approach
+
+1. Load the customer support dataset.
+2. Convert text into numerical features using TF-IDF.
+3. Train a Logistic Regression classifier.
+4. Evaluate predictions using accuracy and a classification report.
+5. Save the trained model using Joblib.
+
+## Limitations
+
+This project currently uses a small educational dataset. Its evaluation results are preliminary and should not be interpreted as production-level model performance.
+
+## Future Improvements
+
+- Expand the training dataset.
+- Improve model evaluation using cross-validation.
+- Build a REST API using FastAPI.
+- Deploy the model for online predictions.
+
+## Author
+
+**Eze Uma Eileen**
+
+Aspiring AI Engineer | Python Developer

@@ -1,0 +1,26 @@
+text,intent
+Where is my package?,delivery
+My order has not arrived yet,delivery
+Can you track my shipment?,delivery
+My delivery is delayed,delivery
+When will my order get here?,delivery
+I was charged twice,billing
+Why is my invoice so high?,billing
+I need a copy of my receipt,billing
+My refund has not appeared,billing
+I want to update my payment method,billing
+I want to return this item,returns
+How do I exchange my purchase?,returns
+The product arrived damaged,returns
+Please tell me your return policy,returns
+I received the wrong item,returns
+I cannot log into my account,account
+Help me reset my password,account
+I forgot my username,account
+My account has been locked,account
+How do I change my email address?,account
+The app keeps crashing,technical_support
+The website is showing an error,technical_support
+I cannot upload a file,technical_support
+The page will not load,technical_support
+I am getting an error message,technical_support
